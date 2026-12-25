@@ -13,7 +13,7 @@ services:
     image: opencloudeu/opencloud:7.2.4
     restart: unless-stopped
     # The first start writes a configuration with random secrets; later starts keep it.
-    entrypoint: ["/bin/sh", "-c", "opencloud init || true; opencloud server"]
+    entrypoint: ["/bin/sh", "-c", "opencloud init --insecure no || true; opencloud server"]
     ports:
       - "127.0.0.1:9200:9200" # OpenCloud's web, WebDAV and the sync apps; put a TLS proxy in front
     volumes:
