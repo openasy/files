@@ -10,7 +10,7 @@
 services:
   opencloud:
     # Pin the exact version you run; Files is written against OpenCloud 7.2 (the production line), see the README.
-    image: opencloudeu/opencloud:7.2.4
+    image: opencloudeu/opencloud:9.1.2
     restart: unless-stopped
     # The first start writes a configuration with random secrets; later starts keep it.
     entrypoint: ["/bin/sh", "-c", "opencloud init --insecure no || true; opencloud server"]
