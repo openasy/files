@@ -8,6 +8,8 @@
     "members": "Members",
     "signIn": "Sign-in",
     "apiTokens": "API tokens",
+    "auditLog": "Audit log",
+    "backups": "Backups",
     "account": "Account"
   },
   "space": {
@@ -212,6 +214,10 @@
     "signin": "Sign-in",
     "signinDetail": "Identity providers people can sign in with, such as OpenAsy Identity, Keycloak or Microsoft Entra ID, and which of their groups give which role.",
     "tokens": "API tokens",
-    "tokensDetail": "For scripts. Each token has one role and an expiry; the secret is shown once. Tokens never reach anyone's files."
+    "tokensDetail": "For scripts. Each token has one role and an expiry; the secret is shown once. Tokens never reach anyone's files.",
+    "audit-log": "Audit log",
+    "audit-logDetail": "Who did what, and what was refused.",
+    "backups": "Backups",
+    "backupsDetail": "Copies of this product's database, and how to restore one."
   }
 }
