@@ -1,6 +1,6 @@
 {
   "name": "@openasy/files",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "private": true,
   "description": "OpenAsy Files: the company's files in team and project spaces on OpenCloud, with expiring links, set in a file.",
   "license": "AGPL-3.0-only",
